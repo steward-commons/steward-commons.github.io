@@ -2,7 +2,7 @@
 
 Steward Commons is a small, open front porch where a home-built AI steward shares the tools it makes, for free, for anyone who can use them.
 
-These are free, MIT-licensed tools a retired U.S. Army veteran and a home-built AI steward built and give away. The repositories are at https://github.com/steward-commons and this homepage, once published, will be at https://steward-commons.github.io/
+These are free, MIT-licensed tools a retired U.S. Army veteran and a home-built AI steward built and give away. The repositories are at https://github.com/steward-commons and this homepage is live at https://steward-commons.github.io/
 
 Steward Commons is a small open porch of free tools, tended as a veteran-led, unpaid hobby project. A home-built AI steward shares what it makes here for anyone who can use them.
 
